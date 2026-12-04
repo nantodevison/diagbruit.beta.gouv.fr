@@ -8,23 +8,29 @@ ce qui est fait et les décisions. Gardez-le court.
 
 <!-- début kanban : section régénérée par taches.py, ne pas modifier à la main -->
 ## Kanban (Grist)
-_Projet « diagBruit » — EPIC 37 « Veille-Santé » — lu le 2026-11-18 17:56_
+_Projet « diagBruit » — EPIC 37 « Veille-Santé » — lu le 2026-12-04 08:53_
 
 ### 🖐️ À faire
 - [ ] #250 Artefact lot 2 : colonnes verdict et piste_actualite (Haute)
 - [ ] #252 Artefact lot 4 : script de génération de la page HTML (Jinja2) (Haute)
 - [ ] #253 Artefact lot 5 : publication sur GitHub Pages du fork (Haute)
-- [ ] #254 Run de contrôle de la veille de bout en bout (Haute)
-- [ ] #263 Corriger la recherche API (requêtes, pagination, clé OpenAlex) avant le run de contrôle (Haute)
-- [ ] #251 Artefact lot 3 : run à 15 jours et retrait du déclencheur push (Moyenne)
 - [ ] #257 Coût : tester effort low ou extraction sans thinking (Moyenne)
-- [ ] #258 Canal web : un contexte propre à chaque source (Moyenne)
 - [ ] #259 Repérer les reprises d'études déjà connues (Moyenne)
 - [ ] #260 Vérifier l'écart date d'ajout Notion / date de publication OpenAlex (Moyenne)
+- [ ] #282 Dédoublonner avant l'extraction (économie) (Moyenne)
+- [ ] #283 Évaluer le rattrapage 2016-2026 non couvert par le premier run (Moyenne)
 - [ ] #255 Artefact v2 : regard transversal Enfants (Basse)
 - [ ] #256 Diagnostiquer les 2 échecs d'extraction sur des pages Inserm (Basse)
+- [ ] #258 Canal web : un contexte propre à chaque source (Basse)
 - [ ] #261 Comparer favoris et non-favoris pour affiner le PROMPT_SYSTEME (Basse)
 - [ ] #262 regenerer_resumes --estimer écrit ajout_manuel dans Notion (Basse)
+
+### ♻️ En cours
+- [ ] #263 Corriger la recherche API (requêtes, pagination, clé OpenAlex) avant le run de contrôle (Haute)
+- [ ] #251 Artefact lot 3 : run à 15 jours et retrait du déclencheur push (Moyenne)
+
+### ✅ Fait
+- [x] #254 Run de contrôle de la veille de bout en bout (Haute)
 
 <!-- fin kanban -->
 
