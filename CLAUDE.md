@@ -68,3 +68,4 @@ Each component has its own `CLAUDE.md` with commands and architecture details:
 - `dagster/CLAUDE.md`
 - `dagster/dbt/CLAUDE.md`
 - `veille-bruit-sante/CLAUDE.md`
+- `poc-urbanisme-plu/CLAUDE.md` (branche `poc-urbanisme-plu` uniquement)
